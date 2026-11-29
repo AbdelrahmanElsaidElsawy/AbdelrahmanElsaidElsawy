@@ -136,7 +136,7 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 🦾 Robot Arms: MoveIt motion planning, inverse kinematics (IK), real-time joint servoing with MATLAB/Simulink  
 - 🐾 Quadruped Robots: whole-body control (WBC) on dog-like platforms with autonomous docking/charging using MATLAB/Simulink  
 - 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink    
-- 🔬 Research: NATO-funded robotics research, industry-partner collaboration, military & EOD applications  
+- 🔬 Research: NATO-funded & academic robotics research, research assistantship (autonomous vehicle lab), peer-reviewed Springer publication, industry partner collaboration, military & EOD applications  
 - 🛠️ Tools: Gazebo, RViz, Docker, Git, MATLAB, Simulink  
 - 🛰️ Sensors: LiDAR, IMU, Ultrasonic  
 - 👨‍💻 Hardware: Arduino, ESP32, Raspberry Pi, SPI & UART  
