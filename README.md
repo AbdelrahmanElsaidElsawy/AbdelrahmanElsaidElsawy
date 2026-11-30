@@ -32,7 +32,7 @@
 ## 📌 About Me
 
 🔭 Research Software Engineer at BeamNG.tech · recently a NATO-funded defense-robotics researcher at Istanbul Technical University (ITU), quadruped & EOD projects
-- 🌱 Exploring robotics (ROS2), game physics, vehicle simulations & automation  
+🌱 Building a custom 7-DOF robotic arm (MPC/RL, admittance control, gravity-compensated hand-guided teaching) · exploring ROS2, game physics, vehicle simulations & automation  
 - 🤝 Open to collaboration on ROS2, C++, Lua, OpenGL, simulator pipelines  
 - 💬 Ask me about robotics, simulations, C++, systems engineering  
 - 📫 Reach me → [a.sawy95@gmail.com](mailto:a.sawy95@gmail.com)
@@ -140,6 +140,7 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 💻 Languages: C++, Python, Lua, XML, JSON  
 - 📦 ROS: ROS1, ROS2, SLAM, TF2, Navigation
 - 🦾 Robot Arms: MoveIt motion planning, inverse kinematics (IK), real-time joint servoing with MATLAB/Simulink  
+- 🦾 Custom 7-DOF Arm: MPC/RL control in polar & Cartesian coordinates over CAN/serial, admittance-controlled linear finger motor (follower–spring: follow the user or return to pose), gravity compensation for hand-guided teaching
 - 🐾 Quadruped Robots: whole-body control (WBC) on dog-like platforms with autonomous docking/charging using MATLAB/Simulink  
 - 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink    
 - 🔬 Research: NATO-funded & academic robotics research, research assistantship (autonomous vehicle lab), peer-reviewed Springer publication, industry partner collaboration, military & EOD applications  
