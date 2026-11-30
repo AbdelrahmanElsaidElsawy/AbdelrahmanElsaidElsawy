@@ -31,7 +31,7 @@
 
 ## 📌 About Me
 
-- 🔭 I’m currently working at <strong>BeamNG.tech</strong> on software development & simulation systems  
+🔭 Research Software Engineer at BeamNG.tech · recently a NATO-funded defense-robotics researcher at Istanbul Technical University (ITU), quadruped & EOD projects
 - 🌱 Exploring robotics (ROS2), game physics, vehicle simulations & automation  
 - 🤝 Open to collaboration on ROS2, C++, Lua, OpenGL, simulator pipelines  
 - 💬 Ask me about robotics, simulations, C++, systems engineering  
@@ -100,6 +100,12 @@
 - Performed QA testing using C++, Python, Lua  
 - Provided technical customer support via Zendesk
 
+### 🐾 Researcher – Istanbul Technical University (ITU)
+📍 Istanbul, Türkiye · Part-time · Aug 2025 – May 2026
+- NATO-funded defense robotics research on an industry-partner quadruped (dog-like) mobile platform
+- Autonomous docking and charging via QR-code visual analysis with whole-body control (WBC)
+- Visual servoing and MoveIt-based motion planning for a mounted robotic AMR in military and bomb-disposal (EOD) scenarios
+
 ### 🤖 Mechatronics Systems Engineer – Ideasparq Robotics  
 📍 Kuala Lumpur, Malaysia · Feb 2020 – Jul 2021  
 - Built ROS-based control systems  
@@ -159,6 +165,9 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 🧠 The Flexural Strength Prediction of Porous Cu-Sn-Ti Composites via ANN  
   📅 RiTA 2018 Conference  
   🔗 DOI: [10.1007/978-981-13-8323-6_34](https://link.springer.com/chapter/10.1007/978-981-13-8323-6_34)
+
+- 🤖 BeamNG.tech with Autoware for autonomous driving research
+  📅 IEEE IV 2025 tutorial — Gifu University / Autoware Foundation
 
 ---
 
