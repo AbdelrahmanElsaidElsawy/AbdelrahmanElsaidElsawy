@@ -154,7 +154,7 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink, QR-based autonomous docking
 - 🔬 Research: NATO-funded & academic robotics research, research assistantship (autonomous vehicle lab), peer-reviewed Springer publication, industry partner collaboration, military & EOD applications  
 - 🛠️ Tools: Gazebo, RViz, Docker, Git, MATLAB, Simulink  
-- 🛰️ Sensors: LiDAR, radar, cameras, IMU, ultrasonic, depth sensors, range sensors  
+- 🛰️ Sensors (BeamNG.tech suite): LiDAR, RADAR (incl. ideal RADAR), camera (color/depth/annotation), advanced IMU, GPS, ultrasonic, G-force, damage, electrics, powertrain data, road network, mesh, state, timer  
 - 👨‍💻 Hardware: Arduino, ESP32, Raspberry Pi, NVIDIA Jetson Nano, SPI & UART  
 - 🔧 Extra: Catia, PCB, soldering, prototyping
 
