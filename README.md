@@ -125,12 +125,12 @@
 
 ### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory, UMPSA
 📍 Sep 2019 – Dec 2019  
-- Laboratory run by the SCaF Lab (Scalable Cybersecurity and Autonomous Systems Laboratory); worked on the SCAV (Smart Campus Autonomous Vehicle) project
+- Laboratory run by the SCAV Lab (Smart Campus Autonomous Vehicle), UMPSA
 - Research collaborator: Prof. Anwar P.P. Abdul Majeed (now Professor of Applied AI, Sunway University); co-authored "The Flexural Strength Prediction of Porous Cu-Sn-Ti Composites via Artificial Neural Networks", Springer LNME 2019 (RiTA 2018 proceedings, volume co-edited by KAIST professors), doi 10.1007/978-981-13-8323-6_34
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
-### 🧪 Mechatronics Internship – SCaF Lab, UMPSA
+### 🧪 Mechatronics Internship – SCAV Lab, UMPSA
 📍 Jun 2018 – Sep 2018  
 - Supervisor: Assoc. Prof. Ts. Dr. Muhammad Aizzat Bin Zakaria (Faculty of Manufacturing and Mechatronic Engineering Technology, UMPSA)
 - Worked on TurtleBot3, ROS, and simulation
