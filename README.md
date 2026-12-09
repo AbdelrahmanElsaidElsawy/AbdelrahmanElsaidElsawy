@@ -128,9 +128,9 @@
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
-### 🧪 Mechatronics Internship – SCaF Lab, Universiti Malaysia Pahang (UMP)
+### 🧪 Mechatronics Internship – SCaF Lab, UMPSA
 📍 Jun 2018 – Sep 2018  
-- Supervisor: Dr. Azza Zakaria
+- Supervisor: Assoc. Prof. Ts. Dr. Muhammad Aizzat Zakaria (Faculty of Manufacturing and Mechatronic Engineering Technology, UMPSA)
 - Worked on TurtleBot3, ROS, and simulation
 
 ---
