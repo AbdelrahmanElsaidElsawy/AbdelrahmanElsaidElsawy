@@ -122,13 +122,13 @@
 - Developed ROS navigation system with EKF-based state estimation for autonomous navigation on NVIDIA Jetson Nano
 - Sensor health monitoring, delivery robot diagnostics
 
-### 🔬 Research Assistant – EEC Autonomous Vehicle Laboratory (SCaF), UMPSA
+### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory (SCAV), UMPSA
 📍 Sep 2019 – Dec 2019  
-- EEC Autonomous Vehicle Laboratory is run by the SCaF Lab (Scalable Cybersecurity and Autonomous Systems Laboratory)
+- Home of the SCAV (Smart Campus Autonomous Vehicle) project
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
-### 🧪 Mechatronics Internship – SCaF Lab, UMPSA
+### 🧪 Mechatronics Internship – SCAV, UMPSA
 📍 Jun 2018 – Sep 2018  
 - Supervisor: Assoc. Prof. Ts. Dr. Muhammad Aizzat Zakaria (Faculty of Manufacturing and Mechatronic Engineering Technology, UMPSA)
 - Worked on TurtleBot3, ROS, and simulation
