@@ -113,24 +113,26 @@
 📍 Kuala Lumpur, Malaysia · Feb 2020 – Jul 2021  
 - Built ROS-based control systems  
 - Implemented EKF-based sensor fusion of dead reckoning, depth/RGB camera, and range sensors for service-robot localization
-- Developed QR-code-based autonomous docking for service robots, enabling autonomous charging
+- Developed QR-code-based autonomous docking for service robots, enabling autonomous charging including wireless charging stations
 - Camera-based perception with depth and RGB cameras for navigation and obstacle detection
 - Used Gazebo, Rviz, Docker for dev/testing
 
 ### 🚚 Autonomous Robotics Engineer – Indestruct  
 📍 GOVTECH contract · Jun 2019 – Jan 2020  
 - Developed ROS navigation system with EKF-based state estimation for autonomous navigation on NVIDIA Jetson Nano
+- Developed QR-code-based autonomous docking for mobile robots in industrial environments
 - Sensor health monitoring, delivery robot diagnostics
 
-### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory (SCAV), UMPSA
+### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory, UMPSA
 📍 Sep 2019 – Dec 2019  
-- Home of the SCAV (Smart Campus Autonomous Vehicle) project
+- Laboratory run by the SCaF Lab (Scalable Cybersecurity and Autonomous Systems Laboratory); worked on the SCAV (Smart Campus Autonomous Vehicle) project
+- Research collaborator: Prof. Anwar P.P. Abdul Majeed (now Professor of Applied AI, Sunway University); co-authored "The Flexural Strength Prediction of Porous Cu-Sn-Ti Composites via Artificial Neural Networks", Springer LNME 2019 (RiTA 2018 proceedings, volume co-edited by KAIST professors), doi 10.1007/978-981-13-8323-6_34
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
-### 🧪 Mechatronics Internship – SCAV, UMPSA
+### 🧪 Mechatronics Internship – SCaF Lab, UMPSA
 📍 Jun 2018 – Sep 2018  
-- Supervisor: Assoc. Prof. Ts. Dr. Muhammad Aizzat Zakaria (Faculty of Manufacturing and Mechatronic Engineering Technology, UMPSA)
+- Supervisor: Assoc. Prof. Ts. Dr. Muhammad Aizzat Bin Zakaria (Faculty of Manufacturing and Mechatronic Engineering Technology, UMPSA)
 - Worked on TurtleBot3, ROS, and simulation
 
 ---
@@ -215,7 +217,7 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - Troubleshooting and Debugging Techniques — Google (Jul 2021)  
 - Using Python to Interact with the Operating System — Google (Jun 2021)  
 - Crash Course on Python — Google (May 2021)  
-- International Conference of Robotics, Intelligence and Applications (RiTA) 2018 — KIAST SG (2018)  
+- International Conference of Robotics, Intelligence and Applications (RiTA) 2018 — KAIST SG (2018)  
 - Boundless Innovation Week — HPMM (Aug 2018)  
 - CAM Computer-Aided Manufacturing Workshop — The Institution of Engineers, Malaysia (Nov 2017)  
 - IEM MATLAB Workshop — The Institution of Engineers, Malaysia (Oct 2017)  
