@@ -114,12 +114,6 @@
 - Camera-based perception with depth and RGB cameras for navigation and obstacle detection
 - Used Gazebo, Rviz, Docker for dev/testing
 
-### 🏭 Robotics Engineer – HyperEver
-📍 Industrial Robotics
-- Developed QR-code-based autonomous docking for mobile robots in industrial environments
-- Sensor integration: dead reckoning, depth/RGB cameras, ultrasonic sensors, bumper sensors, and pressure sensors
-- Camera-based perception using depth and RGB cameras
-
 ### 🚚 Autonomous Robotics Engineer – Indestruct  
 📍 GOVTECH contract · Jun 2019 – Jan 2020  
 - Developed ROS navigation system with EKF-based state estimation for autonomous navigation on NVIDIA Jetson Nano
