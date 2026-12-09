@@ -95,31 +95,36 @@
 
 ### 🧪 Research Software Engineer – BeamNG GmbH  
 📍 Remote · Nov 2021 – Present  
-- Integrated BeamNG.Tech with ROS/ROS2, MATLAB, and Simulink  
-- Developed API bridges for real-time simulation and automation  
+- Integrated BeamNG.Tech sensor pipelines (LiDAR, radar, cameras, road sensors) with ROS/ROS2, MATLAB, and Simulink  
+- Developed API bridges for real-time simulation, sensor data acquisition, and ADAS/autonomous-driving workflows  
 - Performed QA testing using C++, Python, Lua  
 - Provided technical customer support via Zendesk
 
 ### 🐾 Researcher – Istanbul Technical University (ITU)
 📍 Istanbul, Türkiye · Part-time · Aug 2025 – May 2026
 - NATO-funded defense robotics research on an industry-partner quadruped (dog-like) mobile platform
-- Autonomous docking and charging via QR-code visual analysis with whole-body control (WBC)
+- EKF-based sensor fusion and filtering combining odometry, camera, and range-sensor data for robust state estimation
+- Sensor integration: dead reckoning, depth/RGB cameras, ultrasonic sensors, bumper sensors, and pressure sensors
+- Camera-based perception using depth and RGB cameras
+- Developed QR-code-based autonomous docking for mobile robots in industrial environments
 - Visual servoing and MoveIt-based motion planning for a mounted robotic AMR in military and bomb-disposal (EOD) scenarios
 
 ### 🤖 Mechatronics Systems Engineer – Ideasparq Robotics  
 📍 Kuala Lumpur, Malaysia · Feb 2020 – Jul 2021  
 - Built ROS-based control systems  
-- Developed sensor fusion and autonomous navigation systems  
+- Implemented EKF-based sensor fusion of dead reckoning, depth/RGB camera, and range sensors for service-robot localization
+- Developed QR-code-based autonomous docking for service robots, enabling autonomous charging
+- Camera-based perception with depth and RGB cameras for navigation and obstacle detection
 - Used Gazebo, Rviz, Docker for dev/testing
 
-### 🚚 Autonomous Robotics Engineer – ENDSTRUCT  
+### 🚚 Autonomous Robotics Engineer – Indestruct  
 📍 GOVTECH contract · Jun 2019 – Jan 2020  
-- Developed ROS navigation system  
+- Developed ROS navigation system with EKF-based state estimation for autonomous navigation on NVIDIA Jetson Nano
 - Sensor health monitoring, delivery robot diagnostics
 
 ### 🔬 Research Assistant – Autonomous Vehicle Lab  
 📍 University Malaysia Pahang · Sep 2019 – Dec 2019  
-- Developed 3D LiDAR signal pipeline  
+- Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
 ### 🧪 Internship – University Malaysia Pahang  
@@ -139,14 +144,16 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 
 - 💻 Languages: C++, Python, Lua, XML, JSON  
 - 📦 ROS: ROS1, ROS2, SLAM, TF2, Navigation
+- 🎯 Sensor Fusion & State Estimation: EKF (Extended Kalman Filter), Kalman filtering, multi-sensor fusion, state estimation
+- 🎥 Perception: LiDAR/radar/camera perception, multi-object tracking, 3D object detection & segmentation
 - 🦾 Robot Arms: MoveIt motion planning, inverse kinematics (IK), real-time joint servoing with MATLAB/Simulink  
 - 🦾 Custom 7-DOF Arm: MPC/RL control in polar & Cartesian coordinates over CAN/serial, admittance-controlled linear finger motor (follower–spring: follow the user or return to pose), gravity compensation for hand-guided teaching
 - 🐾 Quadruped Robots: whole-body control (WBC) on dog-like platforms with autonomous docking/charging using MATLAB/Simulink  
-- 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink    
+- 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink, QR-based autonomous docking
 - 🔬 Research: NATO-funded & academic robotics research, research assistantship (autonomous vehicle lab), peer-reviewed Springer publication, industry partner collaboration, military & EOD applications  
 - 🛠️ Tools: Gazebo, RViz, Docker, Git, MATLAB, Simulink  
-- 🛰️ Sensors: LiDAR, IMU, Ultrasonic  
-- 👨‍💻 Hardware: Arduino, ESP32, Raspberry Pi, SPI & UART  
+- 🛰️ Sensors: LiDAR, radar, cameras, IMU, ultrasonic, depth sensors, range sensors  
+- 👨‍💻 Hardware: Arduino, ESP32, Raspberry Pi, NVIDIA Jetson Nano, SPI & UART  
 - 🔧 Extra: Catia, PCB, soldering, prototyping
 
 ---
@@ -158,6 +165,13 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 🗣️ Turkish: Limited working proficiency  
 - 🗣️ German: Elementary  
 - 🗣️ Malay: Limited
+
+---
+
+## 🏆 Projects & Competitions
+
+- 🏁 **Malaysia Autonomous Vehicle Challenge (MAVeC 2019) — MARii**  
+  Built a camera-based line-following system and QR-code-based autonomous docking for the competition vehicle
 
 ---
 
@@ -199,7 +213,6 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - Troubleshooting and Debugging Techniques — Google (Jul 2021)  
 - Using Python to Interact with the Operating System — Google (Jun 2021)  
 - Crash Course on Python — Google (May 2021)  
-- Malaysia Autonomous Vehicle Challenge (MAVeC'19) — MARii (Nov 2018)  
 - International Conference of Robotics, Intelligence and Applications (RiTA) 2018 — KIAST SG (2018)  
 - Boundless Innovation Week — HPMM (Aug 2018)  
 - CAM Computer-Aided Manufacturing Workshop — The Institution of Engineers, Malaysia (Nov 2017)  
