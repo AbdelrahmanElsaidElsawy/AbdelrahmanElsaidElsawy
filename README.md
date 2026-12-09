@@ -104,6 +104,9 @@
 📍 Istanbul, Türkiye · Part-time · Aug 2025 – May 2026
 - NATO-funded defense robotics research on an industry-partner quadruped (dog-like) mobile platform
 - EKF-based sensor fusion and filtering combining odometry, camera, and range-sensor data for robust state estimation
+- Sensor integration: dead reckoning, depth/RGB cameras, ultrasonic sensors, bumper sensors, and pressure sensors
+- Camera-based perception using depth and RGB cameras
+- Developed QR-code-based autonomous docking for mobile robots in industrial environments
 - Visual servoing and MoveIt-based motion planning for a mounted robotic AMR in military and bomb-disposal (EOD) scenarios
 
 ### 🤖 Mechatronics Systems Engineer – Ideasparq Robotics  
