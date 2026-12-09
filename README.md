@@ -95,7 +95,7 @@
 
 ### 🧪 Research Software Engineer – BeamNG GmbH  
 📍 Remote · Nov 2021 – Present  
-- Integrated BeamNG.Tech sensor pipelines (LiDAR, radar, cameras, road sensors) with ROS/ROS2, MATLAB, and Simulink  
+- Integrated and validated the full BeamNG.tech sensor suite (Camera with RGB/depth/instance-annotation, LiDAR, RADAR, Ideal RADAR, Ultrasonic, Advanced IMU, GPS, Roads, Powertrain, Mesh Info, State, Electrics, Damage, G-Forces, Timer) with ROS2, MATLAB, and Simulink
 - Developed API bridges for real-time simulation, sensor data acquisition, and ADAS/autonomous-driving workflows  
 - Performed QA testing using C++, Python, Lua  
 - Provided technical customer support via Zendesk
@@ -122,13 +122,15 @@
 - Developed ROS navigation system with EKF-based state estimation for autonomous navigation on NVIDIA Jetson Nano
 - Sensor health monitoring, delivery robot diagnostics
 
-### 🔬 Research Assistant – Autonomous Vehicle Lab  
-📍 University Malaysia Pahang · Sep 2019 – Dec 2019  
+### 🔬 Research Assistant – EEC Autonomous Vehicle Laboratory (SCaF), UMPSA
+📍 Sep 2019 – Dec 2019  
+- EEC Autonomous Vehicle Laboratory is run by the SCaF Lab (Scalable Cybersecurity and Autonomous Systems Laboratory)
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
-### 🧪 Internship – University Malaysia Pahang  
+### 🧪 Mechatronics Internship – SCaF Lab, Universiti Malaysia Pahang (UMP)
 📍 Jun 2018 – Sep 2018  
+- Supervisor: Dr. Azza Zakaria
 - Worked on TurtleBot3, ROS, and simulation
 
 ---
