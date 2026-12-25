@@ -123,10 +123,10 @@
 - Developed QR-code-based autonomous docking for mobile robots in industrial environments
 - Sensor health monitoring, delivery robot diagnostics
 
-### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory, UMPSA
+### 🔬 Research Assistant – AEC Autonomous Vehicle Laboratory (SCAV Lab), UMPSA
 📍 Sep 2019 – Dec 2019  
-- Laboratory run by the SCAV Lab (Smart Campus Autonomous Vehicle), UMPSA
-- Research collaborator: Prof. Anwar P.P. Abdul Majeed (now Professor of Applied AI, Sunway University); co-authored "The Flexural Strength Prediction of Porous Cu-Sn-Ti Composites via Artificial Neural Networks", Springer LNME 2019 (RiTA 2018 proceedings, volume co-edited by KAIST professors), doi 10.1007/978-981-13-8323-6_34
+- Home of the SCAV (Smart Campus Autonomous Vehicle) project
+- Research collaborator: Prof. Anwar P.P. Abdul Majeed (now Professor of Applied AI, Sunway University); co-authored "The Flexural Strength Prediction of Porous Cu-Sn-Ti Composites via Artificial Neural Networks", Springer LNME 2019 (RiTA 2018 proceedings), doi 10.1007/978-981-13-8323-6_34
 - Developed 3D LiDAR signal pipeline and real-time object detection on NVIDIA Jetson Nano  
 - Built middleware layer with ROS
 
@@ -156,7 +156,7 @@ UMPSA Universiti Malaysia Pahang Al-Sultan Abdullah (2016 – 2020)
 - 📷 Machine Vision: camera-based perception, visual servoing, QR-code detection & decoding in MATLAB/Simulink, QR-based autonomous docking
 - 🔬 Research: NATO-funded & academic robotics research, research assistantship (autonomous vehicle lab), peer-reviewed Springer publication, industry partner collaboration, military & EOD applications  
 - 🛠️ Tools: Gazebo, RViz, Docker, Git, MATLAB, Simulink  
-- 🛰️ Sensors: LiDAR, radar, cameras, IMU, ultrasonic, depth sensors, range sensors  
+- 🛰️ Sensors (BeamNG.tech suite): LiDAR, RADAR (incl. ideal RADAR), camera (color/depth/annotation), advanced IMU, GPS, ultrasonic, G-force, damage, electrics, powertrain data, road network, mesh, state, timer  
 - 👨‍💻 Hardware: Arduino, ESP32, Raspberry Pi, NVIDIA Jetson Nano, SPI & UART  
 - 🔧 Extra: Catia, PCB, soldering, prototyping
 
