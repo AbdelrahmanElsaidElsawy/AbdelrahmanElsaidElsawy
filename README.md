@@ -12,17 +12,17 @@
 </p>
 
 <p align="center">
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_DE.pdf" target="_blank"><img alt="Lebenslauf (DE)" src="https://img.shields.io/badge/Lebenslauf_DE-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_FR.pdf" target="_blank"><img alt="CV (FR)" src="https://img.shields.io/badge/CV_FR-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_TR.pdf" target="_blank"><img alt="Özgeçmiş (TR)" src="https://img.shields.io/badge/%C3%96zge%C3%A7mi%C5%9F_TR-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_AR.pdf" target="_blank"><img alt="السيرة (AR)" src="https://img.shields.io/badge/CV_AR-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Lebenslauf.pdf" target="_blank"><img alt="Lebenslauf (DE)" src="https://img.shields.io/badge/Lebenslauf-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae.pdf" target="_blank"><img alt="Curriculum Vitae (FR)" src="https://img.shields.io/badge/Curriculum_Vitae-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_%C3%96zge%C3%A7mi%C5%9F.pdf" target="_blank"><img alt="Özgeçmiş (TR)" src="https://img.shields.io/badge/%C3%96zge%C3%A7mi%C5%9F-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9.pdf" target="_blank"><img alt="السيرة الذاتية (AR)" src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9-1abc9c?style=for-the-badge&logo=book&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_DE_ATS.pdf" target="_blank"><img alt="Download ATS CV DE" src="https://img.shields.io/badge/Download_ATS_CV_DE-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_FR_ATS.pdf" target="_blank"><img alt="Download ATS CV FR" src="https://img.shields.io/badge/Download_ATS_CV_FR-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_TR_ATS.pdf" target="_blank"><img alt="Download ATS CV TR" src="https://img.shields.io/badge/Download_ATS_CV_TR-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
-  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_AR_ATS.pdf" target="_blank"><img alt="Download ATS CV AR" src="https://img.shields.io/badge/Download_ATS_CV_AR-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Lebenslauf_ATS.pdf" target="_blank"><img alt="Download ATS Lebenslauf" src="https://img.shields.io/badge/Download_ATS_Lebenslauf-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae_ATS.pdf" target="_blank"><img alt="Download ATS Curriculum Vitae" src="https://img.shields.io/badge/Download_ATS_Curriculum_Vitae-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_%C3%96zge%C3%A7mi%C5%9F_ATS.pdf" target="_blank"><img alt="Download ATS Özgeçmiş" src="https://img.shields.io/badge/Download_ATS_%C3%96zge%C3%A7mi%C5%9F-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
+  <a href="https://abdelrahmanelsaidelsawy.github.io/cv/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9_ATS.pdf" target="_blank"><img alt="Download ATS السيرة الذاتية" src="https://img.shields.io/badge/Download_ATS_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9-34495e?style=for-the-badge&logo=download&logoColor=white"/></a>
 </p>
 
 <p align="center"><sub>CV source of truth: <code>cv/</code> in this repo (website syncs the PDFs).</sub></p>
