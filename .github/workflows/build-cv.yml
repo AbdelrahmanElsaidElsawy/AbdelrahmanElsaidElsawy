@@ -91,14 +91,14 @@ jobs:
           }
           publish cv.pdf        Abdelrahman_Elsaid_Elsawy_CV.pdf
           publish cv_ats.pdf    Abdelrahman_Elsaid_Elsawy_CV_ATS.pdf
-          publish cv_de.pdf     Abdelrahman_Elsaid_Elsawy_CV_DE.pdf
-          publish cv_ats_de.pdf Abdelrahman_Elsaid_Elsawy_CV_DE_ATS.pdf
-          publish cv_tr.pdf     Abdelrahman_Elsaid_Elsawy_CV_TR.pdf
-          publish cv_ats_tr.pdf Abdelrahman_Elsaid_Elsawy_CV_TR_ATS.pdf
-          publish cv_fr.pdf     Abdelrahman_Elsaid_Elsawy_CV_FR.pdf
-          publish cv_ats_fr.pdf Abdelrahman_Elsaid_Elsawy_CV_FR_ATS.pdf
-          publish cv_ar.pdf     Abdelrahman_Elsaid_Elsawy_CV_AR.pdf
-          publish cv_ats_ar.pdf Abdelrahman_Elsaid_Elsawy_CV_AR_ATS.pdf
+          publish cv_de.pdf     Abdelrahman_Elsaid_Elsawy_Lebenslauf.pdf
+          publish cv_ats_de.pdf Abdelrahman_Elsaid_Elsawy_Lebenslauf_ATS.pdf
+          publish cv_tr.pdf     Abdelrahman_Elsaid_Elsawy_Özgeçmiş.pdf
+          publish cv_ats_tr.pdf Abdelrahman_Elsaid_Elsawy_Özgeçmiş_ATS.pdf
+          publish cv_fr.pdf     Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae.pdf
+          publish cv_ats_fr.pdf Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae_ATS.pdf
+          publish cv_ar.pdf     عبدالرحمن_السعيد_الصاوي_السيرة_الذاتية.pdf
+          publish cv_ats_ar.pdf عبدالرحمن_السعيد_الصاوي_السيرة_الذاتية_ATS.pdf
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add cv/*.pdf
